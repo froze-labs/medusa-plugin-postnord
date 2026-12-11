@@ -1,6 +1,6 @@
 # @froze-labs/medusa-plugin-postnord
 
-PostNord fulfillment plugin for [Medusa](https://medusajs.com) 2.
+PostNord fulfillment plugin for Medusa.
 
 > **Unofficial.** This plugin is not made, endorsed or supported by PostNord. "PostNord" is used
 > only to describe which carrier the plugin works with.
@@ -172,10 +172,10 @@ Add a changeset with `npx changeset` in any pull request that changes the publis
 
 ## Support
 
-This plugin is made and maintained by [Froze Oy](https://froze.fi). Feel free to ask for help,
+This plugin is made and maintained by [Froze](https://froze.fi). Feel free to ask for help,
 report a bug or suggest a new feature: email support@froze.fi or
 [open an issue](https://github.com/froze-labs/medusa-plugin-postnord/issues).
 
 ## License
 
-[MIT](LICENSE) © Froze Oy
+MIT © Froze Oy
